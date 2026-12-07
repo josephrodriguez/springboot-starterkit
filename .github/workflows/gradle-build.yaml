@@ -9,7 +9,7 @@ on:
     types: [opened, synchronize, reopened]
 jobs:
   gradle:
-    uses: josephrodriguez/github-workflow/.github/workflows/java-gradle-build.yaml@1cba50b957d50074f61d50a552fa13cbcac4c40a
+    uses: josephrodriguez/github-workflow/.github/workflows/java-gradle-build.yaml@ab9605fb08529185331cb7a88c1102e4472aec89
     with:
       cache_gradle: true
       cache_sonar: true
