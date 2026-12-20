@@ -13,7 +13,7 @@ jobs:
             platform: linux/amd64
           - runner: ubuntu-26.04-arm
             platform: linux/arm64
-    uses: josephrodriguez/github-workflow/.github/workflows/docker-build-release-by-digest.yaml@1cba50b957d50074f61d50a552fa13cbcac4c40a
+    uses: josephrodriguez/github-workflow/.github/workflows/docker-build-release-by-digest.yaml@ab9605fb08529185331cb7a88c1102e4472aec89
     with:
       github_runner: ${{ matrix.build.runner }}
       docker_image_name: ghcr.io/${{ github.repository }}
