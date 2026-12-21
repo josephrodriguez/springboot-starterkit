@@ -25,7 +25,7 @@ jobs:
       DOCKER_REGISTRY_USERNAME: ${{ github.actor }}
       DOCKER_REGISTRY_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   push:
-    uses: josephrodriguez/github-workflow/.github/workflows/docker-push-release-by-digest.yaml@ab9605fb08529185331cb7a88c1102e4472aec89
+    uses: josephrodriguez/github-workflow/.github/workflows/docker-push-release-by-digest.yaml@b18c321f9a76c816c6f6b8fc138edbe0a27301c5
     permissions:
       packages: write
       contents: read
